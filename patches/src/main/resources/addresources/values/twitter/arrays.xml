@@ -60,6 +60,18 @@
         <item>@string/drawer_imprint_title</item>
     </string-array>
 
+    <string-array name="piko_array_navbar_position">
+        <item>@string/piko_pref_customisation_navbarposition_default</item>
+        <item>@string/piko_pref_customisation_navbarposition_bottom</item>
+        <item>@string/piko_pref_customisation_navbarposition_left</item>
+    </string-array>
+
+    <string-array name="piko_array_navbar_position_val">
+        <item>default</item>
+        <item>bottom</item>
+        <item>left</item>
+    </string-array>
+
     <string-array name="piko_array_navbar">
         <item>@string/tab_home_title</item>
         <item>@string/tab_explore_title</item>

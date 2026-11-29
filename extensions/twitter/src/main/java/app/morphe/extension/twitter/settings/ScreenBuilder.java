@@ -782,6 +782,16 @@ public class ScreenBuilder {
             );
         }
 
+        if (SettingsStatus.navBarPosition) {
+            addPreference(category,
+                    helper.listPreference(
+                            str("piko_pref_customisation_navbarposition"),
+                            str("piko_pref_customisation_navbarposition_desc"),
+                            Settings.NAVBAR_POSITION
+                    )
+            );
+        }
+
         if (SettingsStatus.navBarCustomisation) {
            addPreference(category,
                     helper.multiSelectListPref(

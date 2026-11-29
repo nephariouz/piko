@@ -103,6 +103,7 @@ public class Settings {
     public static final StringSetting CUSTOM_EXPLORE_TABS = new StringSetting("customisation_explore_tabs", "");
     public static final StringSetting CUSTOM_SIDEBAR_TABS = new StringSetting("customisation_sidebar_tabs", "");
     public static final StringSetting CUSTOM_NAVBAR_TABS = new StringSetting("customisation_navbar_tabs", "");
+    public static final StringSetting NAVBAR_POSITION = new StringSetting("customisation_navbar_position", "default");
     public static final StringSetting CUSTOM_INLINE_TABS = new StringSetting("customisation_inlinebar_tabs", "");
     public static final StringSetting CUSTOM_SEARCH_TABS = new StringSetting("customisation_search_tabs", "");
     public static final StringSetting CUSTOM_NOTIFICATION_TABS = new StringSetting("customisation_notification_tabs", "");

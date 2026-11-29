@@ -419,6 +419,31 @@ public class Pref {
         return getList(Settings.CUSTOM_NAVBAR_TABS.key);
     }
 
+    public static final String NAVBAR_POSITION_DEFAULT = "default";
+    public static final String NAVBAR_POSITION_BOTTOM = "bottom";
+    public static final String NAVBAR_POSITION_LEFT = "left";
+
+    public static String navbarPosition() {
+        String position = Utils.getStringPref(Settings.NAVBAR_POSITION);
+        if (NAVBAR_POSITION_BOTTOM.equals(position) || NAVBAR_POSITION_LEFT.equals(position)) {
+            return position;
+        }
+        return NAVBAR_POSITION_DEFAULT;
+    }
+
+    /** Alias kept for callers that use the wording "location". */
+    public static String navbarLocation() {
+        return navbarPosition();
+    }
+
+    public static boolean isNavbarPositionBottom() {
+        return NAVBAR_POSITION_BOTTOM.equals(navbarPosition());
+    }
+
+    public static boolean isNavbarPositionLeft() {
+        return NAVBAR_POSITION_LEFT.equals(navbarPosition());
+    }
+
     public static ArrayList inlineBar() {
         return getList(Settings.CUSTOM_INLINE_TABS.key);
     }

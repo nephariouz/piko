@@ -64,6 +64,9 @@ public class ListPref extends ListPreference {
         }else if (key == Settings.CUSTOM_TIMELINE_TABS.key) {
             entries = ResourceUtils.getStringArray("piko_array_timelinetabs");
             entriesValues = ResourceUtils.getStringArray("piko_array_timelinetabs_val");
+        }else if (key == Settings.NAVBAR_POSITION.key) {
+            entries = ResourceUtils.getStringArray("piko_array_navbar_position");
+            entriesValues = ResourceUtils.getStringArray("piko_array_navbar_position_val");
         }else if (key == Settings.VID_MEDIA_HANDLE.key) {
             entries = ResourceUtils.getStringArray("piko_array_download_media_handle");
             entriesValues = ResourceUtils.getStringArray("piko_array_download_media_handle_val");

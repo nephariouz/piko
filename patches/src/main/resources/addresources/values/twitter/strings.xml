@@ -230,6 +230,11 @@
     <string name="piko_pref_customisation_timelinetabs_both">Show both</string>
     <string name="piko_pref_customisation_sidebartabs">Side bar items to hide</string>
     <string name="piko_pref_customisation_navbartabs">Navigation bar items to hide</string>
+    <string name="piko_pref_customisation_navbarposition">Navigation bar position</string>
+    <string name="piko_pref_customisation_navbarposition_desc">Pin the navigation bar to the bottom or left, or keep the app\'s dynamic behavior</string>
+    <string name="piko_pref_customisation_navbarposition_default">Default (dynamic)</string>
+    <string name="piko_pref_customisation_navbarposition_bottom">Pin to bottom</string>
+    <string name="piko_pref_customisation_navbarposition_left">Pin to left</string>
     <string name="piko_pref_customisation_inlinetabs">Inline bar items to hide</string>
     <string name="piko_pref_customisation_exploretabs">Explore tabs to hide</string>
     <string name="piko_pref_customisation_searchtabs">Search tabs to hide</string>
