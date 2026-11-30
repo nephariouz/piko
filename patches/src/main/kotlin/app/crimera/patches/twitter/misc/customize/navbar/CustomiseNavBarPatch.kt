@@ -201,5 +201,6 @@ val customiseNavBarPatch =
 
             enableSettings("navBarCustomisation")
             flagSettings("navbarFix")
+            flagSettings("navBarPosition")
         }
     }

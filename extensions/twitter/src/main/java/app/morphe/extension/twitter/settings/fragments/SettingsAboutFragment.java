@@ -120,6 +120,7 @@ public class SettingsAboutFragment extends PreferenceFragment {
         flags.put(str("piko_pref_customisation_timelinetabs"),SettingsStatus.timelineTabCustomisation);
         flags.put(str("piko_pref_customisation_exploretabs"),SettingsStatus.exploreTabCustomisation);
         flags.put(str("piko_pref_customisation_navbartabs"),SettingsStatus.navBarCustomisation);
+        flags.put(str("piko_pref_customisation_navbarposition"),SettingsStatus.navBarPosition);
         flags.put(str("piko_pref_customisation_sidebartabs"),SettingsStatus.sideBarCustomisation);
         flags.put(str("piko_pref_disable_auto_timeline_scroll"),SettingsStatus.disableAutoTimelineScroll);
         flags.put(str("piko_pref_hide_live_threads"),SettingsStatus.hideLiveThreads);

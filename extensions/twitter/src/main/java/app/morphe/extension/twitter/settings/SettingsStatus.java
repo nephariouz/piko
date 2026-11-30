@@ -59,6 +59,7 @@ public class SettingsStatus {
     public static boolean exploreTabCustomisation = false;
     public static boolean sideBarCustomisation = false;
     public static boolean navBarCustomisation = false;
+    public static boolean navBarPosition = false;
     public static boolean inlineBarCustomisation = false;
     public static boolean searchTabCustomisation = false;
     public static boolean mediaLinkHandle = false;
@@ -333,6 +334,10 @@ public class SettingsStatus {
         navBarCustomisation = true;
     }
 
+    public static void navBarPosition() {
+        navBarPosition = true;
+    }
+
     public static void defaultReplySortFilter() {
         defaultReplySortFilter = true;
     }
@@ -434,7 +439,7 @@ public class SettingsStatus {
     }
 
     public static boolean enableCustomisationSection() {
-        return (moreInfoOnProfile || appIconCustomisation || notificationTabCustomisation || searchTabCustomisation || typeaheadCustomisation || exploreTabCustomisation || customPostFontSize || inlineBarCustomisation || navBarCustomisation || sideBarCustomisation || profileTabCustomisation || timelineTabCustomisation || defaultReplySortFilter);
+        return (moreInfoOnProfile || appIconCustomisation || notificationTabCustomisation || searchTabCustomisation || typeaheadCustomisation || exploreTabCustomisation || customPostFontSize || inlineBarCustomisation || navBarCustomisation || navBarPosition || sideBarCustomisation || profileTabCustomisation || timelineTabCustomisation || defaultReplySortFilter);
     }
     public static boolean loggingSection() {
         return (serverResponseLogging || serverResponseLoggingOverwriteFile);

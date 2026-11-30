@@ -29,6 +29,7 @@ object Constants {
     const val PREF_DESCRIPTOR = "$INTEGRATIONS_PACKAGE/Pref"
     const val PATCHES_DESCRIPTOR = "$INTEGRATIONS_PACKAGE/patches"
     const val CUSTOMISE_DESCRIPTOR = "$PATCHES_DESCRIPTOR/customise/Customise"
+    const val NAVBAR_POSITION_DESCRIPTOR = "$PATCHES_DESCRIPTOR/customise/NavBarPosition"
     const val NATIVE_DESCRIPTOR = "$PATCHES_DESCRIPTOR/nativeFeatures"
 
     const val SSTS_DESCRIPTOR = "invoke-static {}, $ACTIVITY_SETTINGS_CLASS/SettingsStatus;"

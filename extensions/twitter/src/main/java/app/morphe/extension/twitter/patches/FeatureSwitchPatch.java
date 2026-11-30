@@ -60,6 +60,17 @@ public class FeatureSwitchPatch {
         }
     }
 
+    private static void navBarPosition() {
+        String position = Pref.navbarPosition();
+        if (Pref.NAVBAR_POSITION_DEFAULT.equals(position)) {
+            return;
+        }
+
+        // Newer X builds switch to a left navigation rail when the window becomes wide.
+        // Keeping this flag enabled forces the navigation bar back to the bottom.
+        addFlag("android_x_lite_persistent_bottom_nav_enabled", Pref.isNavbarPositionBottom());
+    }
+
     private static void immersivePlayer() {
         addFlag("explore_relaunch_enable_immersive_player_across_twitter", Pref.hideImmersivePlayer());
     }

@@ -14,8 +14,10 @@ import app.crimera.patches.twitter.premium.redirectBMNavBar.redirectBMTab
 import app.crimera.patches.twitter.utils.Constants.ACTIVITY_HOOK_CLASS
 import app.crimera.patches.twitter.utils.Constants.ACTIVITY_SETTINGS_CLASS
 import app.crimera.patches.twitter.utils.Constants.DEEPLINK_HOOK_CLASS
+import app.crimera.patches.twitter.utils.Constants.NAVBAR_POSITION_DESCRIPTOR
 import app.crimera.patches.twitter.utils.Constants.SSTS_DESCRIPTOR
 import app.crimera.patches.twitter.utils.Constants.UTILS_DESCRIPTOR
+import app.crimera.patches.twitter.utils.enableSettings
 import app.morphe.patcher.extensions.InstructionExtensions.addInstruction
 import app.morphe.patcher.extensions.InstructionExtensions.addInstructions
 import app.morphe.patcher.extensions.InstructionExtensions.addInstructionsWithLabels
@@ -223,6 +225,13 @@ val settingsPatch =
             twitterInitHook.fingerprint.method.addInstruction(
                 0,
                 "$SSTS_DESCRIPTOR->load()V",
+            )
+
+            enableSettings("navBarPosition")
+
+            twitterInitHook.fingerprint.method.addInstruction(
+                0,
+                "invoke-static {}, $NAVBAR_POSITION_DESCRIPTOR;->install()V",
             )
 
             // execute ends.
